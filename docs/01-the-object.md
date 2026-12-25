@@ -76,7 +76,7 @@ own four-row split therefore sums to 461,421 against an object of 461,317 —
 over by 104, which is `HIGHSCOR.TNG` exactly.
 [09](09-the-box-and-the-corrections.md) C.1.
 
-## One mtime, and it is Christmas Eve
+## One mtime, and it is a constant
 
 ```
 python tools/mtimes.py iggdt --waves
@@ -85,10 +85,13 @@ wave 1   1996-12-24 23:32:00 .. 1996-12-24 23:32:00
          26 files   461317 bytes   100.00%
 ```
 
-**One wave, to the second, over all twenty-six files.** That is the clean case
+**One wave, to the second, over all twenty-six files.** It looks like the clean case
 of the rule `pc-rpgmakermv-doc/docs/08` wrote — *an installation that has never
 been patched carries one wave, because every file's mtime is the moment of the
 single operation that wrote it.*
+
+**It is not that case.** `1996-12-24 23:32:00` is the value TorrentZip writes into
+every archive it repacks, so the single operation is real and its date is not.
 
 What the wave does **not** carry is the game's date, and
 [07](07-the-clocks.md) is a whole chapter about that, because Tangentopoli began

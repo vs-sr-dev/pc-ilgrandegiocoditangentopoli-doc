@@ -291,6 +291,12 @@ taken** — the crop at twenty-four times, which shows the held object is grey a
 white with no green and no red in it, and the tricolour census, which is nine
 lines of code and one command.
 
+**C.15 — the mtime was accepted as a witness, and it is TorrentZip's
+constant.** Added in December 2026, after publication. `1996-12-24 23:32:00` is
+written by that tool into every archive it repacks and dates nothing; *Mystic
+Towers* had already established it in this collection. The `Year` of 1996 rested
+on it alone, so it now rests on nothing ([07](07-the-clocks.md)).
+
 ---
 
 ## § 6 — The hunch, scored in a paragraph as instructed

@@ -17,7 +17,7 @@ repository because it is testimony and not a measurement.
 | title | *Il grande gioco di Tangentopoli*, `V. 1.0` |
 | platform | MS-DOS, VGA mode 13h, 320 × 200 × 256 |
 | files / bytes | 26 / 461,317, one flat folder, 26 distinct sha1 |
-| mtime | 1996-12-24 23:32:00, one wave, 26 of 26 |
+| mtime | 1996-12-24 23:32:00, one wave, 26 of 26 — TorrentZip's constant, not a date |
 | **made by** | **Guglielmo Duccoli, Roberto Piazzolla, Michele Ferrara, Thimoty Barbieri** |
 | identified | **10.4611 % opening → 99.9775 % closing** |
 | the format | `PX`, `FF <count> <byte>`, 10 + 768 + 64,000 = 64,778, **residue 0 on 23 of 23** |

@@ -27,7 +27,7 @@ witnesses disagree in an interesting way.
 number in the whole object is `V. 1.0`, in fifty-two bytes of DOS header
 padding, and a version number is not a date.
 
-## Witness one: the file system, and it says 1996
+## Witness one: the file system, and it is struck out
 
 ```
 python tools/mtimes.py iggdt --waves
@@ -36,17 +36,22 @@ wave 1   1996-12-24 23:32:00 .. 1996-12-24 23:32:00
          26 files   461317 bytes   100.00%
 ```
 
-**One wave, to the second, over twenty-six files.** That is a directory record
-and nothing more. It records the moment somebody wrote these files onto this
-medium; it does not record when the program was written, and it is the weakest
-witness this index has ever been asked to accept.
+**One wave, to the second, over twenty-six files, and it dates nothing.**
+`1996-12-24 23:32:00` is the fixed value TorrentZip writes into every entry of
+every archive, so that two people packing the same files get the same ZIP. This
+collection had already met it on *Mystic Towers*, with the ZIP in hand and the
+tool's signature in its comment
+([pc-mystictowers-doc, docs/02](https://github.com/vs-sr-dev/pc-mystictowers-doc/blob/master/docs/02-one-timestamp-seven-times.md)).
+Here the files arrived loose, so the ZIP is an inference from the value itself.
+
+**Corrected in December 2026.** This section used to say that the stamp records
+the moment somebody wrote these files onto this medium. It does not: the files
+went through a TorrentZip archive at some later, unknown moment.
 
 `pc-rpgmakermv-doc/docs/08` drew the distinction the previous object needed:
 a copyright field is *an attribution rather than a derivation*. **A file system
-mtime is a notch below that again** — it is neither. It is a fact about a copy.
-
-And it is Christmas Eve at half past eleven at night, which is a fact about a
-copy that is hard not to enjoy.
+mtime is a notch below that again** — it is neither. This one is lower still: it
+is a fact about a tool.
 
 ## Witness two: the game, and it says 1993
 
@@ -86,6 +91,11 @@ points the same way as the intro and away from the mtime.
 
 ## What goes in the `Year` cell, and why
 
+**Corrected in December 2026: the 1996 below has lost its only witness.** With
+the mtime struck out, no witness dates the artefact. What is left is the
+fiction, set before 1993, and a panel that stops at DOS 6, and both point at the
+years around 1993. The reasoning that led to 1996 is kept as it was written.
+
 **1996**, and the row says what that is.
 
 The reasoning, since it is not obvious:
@@ -105,14 +115,13 @@ one that admits it.**
 
 ## The interesting version of the question, which stays open
 
-Between the fiction's 1993 and the medium's Christmas Eve 1996 there are three
-or four years, and the object gives no way to divide them. Three readings fit
-every byte here equally well:
+The object gives a fiction set before 1993 and no date of its own. Three
+readings fit every byte here equally well:
 
 1. written in 1992–93 and released late, when the subject was already cooling;
-2. written in 1992–93, released then, and this particular copy is a 1996
+2. written in 1992–93, released then, and this particular copy is a later
    re-packaging for a magazine cover disc or a shareware collection;
-3. written in 1996 as a period piece about events four years old.
+3. written some years later as a period piece.
 
 **The third is the least likely and is not excluded.** Nothing in 461,317 bytes
 chooses. The `V. 1.0` in the header padding is consistent with all three.

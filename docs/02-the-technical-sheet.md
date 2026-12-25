@@ -17,7 +17,7 @@ that produces it and the file in `notes/` that holds the output.*
 | bytes | 461,317 | `python tools/treecensus.py iggdt` |
 | directories | 0 | `python tools/treecensus.py iggdt` |
 | distinct sha1 | 26 of 26 | `python tools/hashall.py iggdt` |
-| mtime | 1996-12-24 23:32:00, one wave, 26 of 26 | `python tools/mtimes.py iggdt --waves` |
+| mtime | 1996-12-24 23:32:00, one wave, 26 of 26 — TorrentZip's constant, not a date | `python tools/mtimes.py iggdt --waves` |
 | installs to | `%1\TANGENT`, `%1` in C: .. P: | `INSTALL.BAT` |
 | identified | **99.9775 %** | `python tools/coverage.py tree --root iggdt` |
 
